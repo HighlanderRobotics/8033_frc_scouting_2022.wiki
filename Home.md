@@ -13,3 +13,13 @@ robotBecomesMobile   = 3,
 chezyChamps2022 ("Chezy Champs 2022")
 - Event Code: "2022cc"
 ```
+
+## Climbing Challenge
+```dart
+didntClimb  = 0
+failedClimb = 1
+bottomBar   = 2
+middleBar   = 3
+highBar     = 4
+traversal   = 5
+```

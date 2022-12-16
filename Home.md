@@ -32,7 +32,7 @@ mix     = 2
 ```
 
 ## Overall Defense and Defense Frequency Rating
-``dart
+```dart
 0
 1
 2

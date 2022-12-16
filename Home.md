@@ -29,3 +29,15 @@ traversal   = 5
 offense = 0
 defense = 1
 mix     = 2
+```
+
+## Overall Defense and Defense Frequency Rating
+``dart
+0
+1
+2
+3
+4
+5
+```
+NOTE: 0 means there was no defense played (indicated by RobotRole as set to offense)

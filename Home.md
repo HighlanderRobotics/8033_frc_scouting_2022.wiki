@@ -23,3 +23,9 @@ middleBar   = 3
 highBar     = 4
 traversal   = 5
 ```
+
+## Robot Role
+``dart
+offense = 0
+defense = 1
+mix     = 2

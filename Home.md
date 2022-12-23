@@ -1,10 +1,10 @@
 ## EventType
 
 ```dart
-shotSuccess          = 0,
-shotMiss             = 1,
-robotBecomesImmobile = 2,
-robotBecomesMobile   = 3,
+shotSuccess          = 0
+shotMiss             = 1
+robotBecomesImmobile = 2
+robotBecomesMobile   = 3
 ```
 
 ## CompetitionKey
